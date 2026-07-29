@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Doctors | CarePlus Hospital</title>
+  <meta name="description" content="Search and filter through our board-certified medical specialists. Book consultations instantly with CarePlus doctors.">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="page-loader" class="loader-wrapper">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-custom" href="index.html">
+        <i class="fas fa-heartbeat"></i> ARO Hospital
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="doctors.html">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="departments.html">Departments</a></li>
+          <!-- <li class="nav-item"><a class="nav-link nav-link-custom" href="working-hours.html">Hours</a></li> -->
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+          <li class="nav-item" id="nav-session-area">
+            <a class="nav-link nav-link-custom nav-item-login" href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+          </li>
+
+          <li class="nav-item" id="nav-session-area">
+            <a class="nav-link nav-link-custom nav-item-login" href="signup.php  "><i class="fas fa-sold fa-user"></i> Register</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button class="theme-toggle-btn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- EMERGENCY BANNER -->
+  <div class="emergency-banner">
+    <div class="container">
+      <div class="emergency-content">
+        <span><i class="fas fa-exclamation-triangle me-2 animate__animated animate__flash animate__infinite"></i> <strong>24/7 Emergency Line:</strong> Immediate critical care and ambulance services.</span>
+        <span class="emergency-phone"><i class="fas fa-phone-alt"></i> +1 (800) 555-0199</span>
+      </div>
+    </div>
+  </div>
+
+ 
+<!-- DOCTORS SECTION -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Doctors</h2>
+            <p class="text-muted">Meet our experienced and qualified medical specialists.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Doctor 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-sm h-100 text-center">
+                    <img src="img/oistin.png" class="card-img-top" alt="Doctor">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Dr.Oistin</h5>
+                        <p class="text-primary mb-1">Cardiologist</p>
+                        <small class="text-muted">15+ Years Experience</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-sm h-100 text-center">
+                    <img src="images/doctor2.jpg" class="card-img-top" alt="Doctor">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Dr. Priya Verma</h5>
+                        <p class="text-primary mb-1">Dermatologist</p>
+                        <small class="text-muted">12+ Years Experience</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 3 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-sm h-100 text-center">
+                    <img src="images/doctor3.jpg" class="card-img-top" alt="Doctor">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Dr. Amit Kumar</h5>
+                        <p class="text-primary mb-1">Neurologist</p>
+                        <small class="text-muted">18+ Years Experience</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 4 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-sm h-100 text-center">
+                    <img src="images/doctor4.jpg" class="card-img-top" alt="Doctor">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Dr. Sneha Patil</h5>
+                        <p class="text-primary mb-1">Pediatrician</p>
+                        <small class="text-muted">10+ Years Experience</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-sm h-100 text-center">
+                    <img src="images/doctor5.jpg" class="card-img-top" alt="Doctor">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Dr. Vikram Singh</h5>
+                        <p class="text-primary mb-1">Orthopedic Surgeon</p>
+                        <small class="text-muted">14+ Years Experience</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 6 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-sm h-100 text-center">
+                    <img src="images/doctor6.jpg" class="card-img-top" alt="Doctor">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Dr. Neha Joshi</h5>
+                        <p class="text-primary mb-1">Gynecologist</p>
+                        <small class="text-muted">16+ Years Experience</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 7 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-sm h-100 text-center">
+                    <img src="images/doctor7.jpg" class="card-img-top" alt="Doctor">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Dr. Arjun Rao</h5>
+                        <p class="text-primary mb-1">ENT Specialist</p>
+                        <small class="text-muted">11+ Years Experience</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 8 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-sm h-100 text-center">
+                    <img src="images/doctor8.jpg" class="card-img-top" alt="Doctor">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Dr. Kavita Mehta</h5>
+                        <p class="text-primary mb-1">Dentist</p>
+                        <small class="text-muted">13+ Years Experience</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+  <!-- DYNAMIC DOCTORS GRID -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4" id="doctors-cards-grid">
+        <!-- JS inserts doctor cards here -->
+      </div>
+      <div id="no-doctors-alert" class="text-center py-5 d-none">
+        <div class="fs-1 text-muted mb-3"><i class="far fa-frown"></i></div>
+        <h4 class="fw-bold text-muted">No Doctors Found</h4>
+        <p class="text-muted small">Try refining your search text or choosing a different department.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white pt-5 pb-4" style="background-color: #0E1628 !important; border-top: 3px solid var(--primary);">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h4 class="fw-bold text-white mb-4"><i class="fas fa-heartbeat text-primary me-2"></i>CarePlus</h4>
+          <p class="text-muted">A premium healthcare provider offering clinical expertise, state-of-the-art diagnostic facilities, and compassionate patient care.</p>
+          <div class="d-flex gap-3 fs-5 mt-3">
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Quick Links</h5>
+          <ul class="list-unstyled text-muted d-flex flex-column gap-2">
+            <li><a href="index.html" class="hover-text-primary">Home</a></li>
+            <li><a href="about.html" class="hover-text-primary">About Us</a></li>
+            <li><a href="doctors.html" class="hover-text-primary">Doctors</a></li>
+            <li><a href="departments.html" class="hover-text-primary">Departments</a></li>
+            <li><a href="working-hours.html" class="hover-text-primary">Working Hours</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Contact Details</h5>
+          <p class="text-muted mb-2"><i class="fas fa-map-marker-alt text-primary me-2"></i> 123 Healthcare Blvd, Medical District, NY 10021</p>
+          <p class="text-muted mb-2"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (212) 555-0180</p>
+          <p class="text-muted mb-2"><i class="fas fa-envelope text-primary me-2"></i> contact@careplus.com</p>
+          <p class="text-danger fw-bold"><i class="fas fa-ambulance me-2"></i> Emergency: +1 (800) 555-0199</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Newsletter</h5>
+          <p class="text-muted small">Subscribe to get latest medical advice, wellness reports, and schedule updates.</p>
+          <form id="newsletter-form" class="mt-3">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Email Address" required style="border-radius: 50px 0 0 50px; font-size: 0.85rem;">
+              <button class="btn btn-primary" type="submit" style="border-radius: 0 50px 50px 0; background-color: var(--primary); border-color: var(--primary);"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <hr class="border-secondary mt-5 mb-4">
+      <div class="d-flex justify-content-between flex-wrap text-muted small">
+        <p class="m-0">&copy; 2026 ARO Hospital. All rights reserved.</p>
+        <!-- <p class="m-0">Designed by Antigravity</p> -->
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- LIVE CHAT WIDGET -->
+  <div class="chat-widget">
+    <button id="chat-btn" class="chat-btn" aria-label="Open Chat"><i class="fas fa-comments"></i></button>
+    <div id="chat-window" class="chat-window">
+      <div class="chat-header">
+        <div class="chat-hospital-info">
+          <div class="chat-avatar"><i class="fas fa-user-md"></i></div>
+          <div>
+            <h5 class="chat-header-title">CarePlus Assistant</h5>
+            <span class="chat-header-status">Online</span>
+          </div>
+        </div>
+        <button id="chat-close" class="chat-close" aria-label="Close Chat"><i class="fas fa-times"></i></button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="chat-msg chat-msg-received">
+          Hello! Welcome to CarePlus Hospital. How can I help you today? You can ask about booking appointments, doctor availability, or working hours.
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input" class="chat-input" placeholder="Type a message...">
+        <button id="chat-send-btn" class="chat-send-btn" aria-label="Send Message"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS Modules -->
+  <script src="js/data-store.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Live Doctor Filter Logic -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const grid = document.getElementById("doctors-cards-grid");
+      const alertNoDoc = document.getElementById("no-doctors-alert");
+      const searchInput = document.getElementById("doctor-search-input");
+      const filterSelect = document.getElementById("department-filter-select");
+
+      function renderDoctors() {
+        const query = searchInput.value.toLowerCase().trim();
+        const dept = filterSelect.value;
+        const doctors = window.CarePlusDB.getDoctors();
+
+        // Filter list
+        const filtered = doctors.filter(doc => {
+          const matchName = doc.doctor_name.toLowerCase().includes(query);
+          const matchDept = !dept || doc.specialization === dept;
+          return matchName && matchDept;
+        });
+
+        // Clear grid
+        grid.innerHTML = "";
+
+        if (filtered.length === 0) {
+          alertNoDoc.classList.remove("d-none");
+          return;
+        }
+        alertNoDoc.classList.add("d-none");
+
+        // Build cards
+        filtered.forEach(doc => {
+          const col = document.createElement("div");
+          col.className = "col-lg-3 col-md-6";
+          col.innerHTML = `
+            <div class="doctor-card">
+              <div class="doctor-img-wrapper">
+                ${doc.avatar}
+                <div class="doctor-rating"><i class="fas fa-star"></i> ${doc.rating}</div>
+              </div>
+              <div class="doctor-info">
+                <span class="doctor-spec">${doc.specialization}</span>
+                <h4 class="doctor-name">${doc.doctor_name}</h4>
+                <ul class="doctor-details-list">
+                  <li><i class="fas fa-graduation-cap"></i> ${doc.qualification}</li>
+                  <li><i class="fas fa-briefcase"></i> ${doc.experience} Experience</li>
+                  <li><i class="far fa-calendar-alt"></i> ${doc.available_days}</li>
+                  <li><i class="far fa-clock"></i> ${doc.available_time}</li>
+                  <li><i class="fas fa-language"></i> ${doc.languages}</li>
+                </ul>
+                <div class="doctor-fee">
+                  $${doc.fee} <span>Consultation Fee</span>
+                </div>
+                <a href="appointment.html?doc=${encodeURIComponent(doc.doctor_id)}" class="btn btn-primary-custom btn-ripple mt-3 w-100 btn-ripple"><i class="fas fa-calendar-alt me-2"></i>Book Consultation</a>
+              </div>
+            </div>
+          `;
+          grid.appendChild(col);
+        });
+      }
+
+      // Hook events
+      searchInput.addEventListener("input", renderDoctors);
+      filterSelect.addEventListener("change", renderDoctors);
+
+      // Initial run
+      renderDoctors();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Departments | CarePlus Hospital</title>
+  <meta name="description" content="Explore our wide range of medical departments. CarePlus Hospital hosts state-of-the-art facilities for Cardiology, Neurology, Orthopedics, and more.">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="page-loader" class="loader-wrapper">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-custom" href="index.html">
+        <i class="fas fa-heartbeat"></i> ARO HOSPITAL
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="doctors.html">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="departments.html">Departments</a></li>
+          <!-- <li class="nav-item"><a class="nav-link nav-link-custom" href="working-hours.html">Hours</a></li> -->
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+          <li class="nav-item" id="nav-session-area">
+            <a class="nav-link nav-link-custom nav-item-login" href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+          </li>
+          <li class="nav-item" id="nav-session-area">
+            <a class="nav-link nav-link-custom nav-item-login" href="signup.php  "><i class="fas fa-sold fa-user"></i> Register</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button class="theme-toggle-btn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- EMERGENCY BANNER -->
+  <div class="emergency-banner">
+    <div class="container">
+      <div class="emergency-content">
+        <span><i class="fas fa-exclamation-triangle me-2 animate__animated animate__flash animate__infinite"></i> <strong>24/7 Emergency Line:</strong> Immediate critical care and ambulance services.</span>
+        <span class="emergency-phone"><i class="fas fa-phone-alt"></i> +1 (800) 555-0199</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <section class="py-5 text-center" style="background: radial-gradient(circle at 10% 80%, rgba(0, 180, 216, 0.05) 0%, transparent 60%);">
+    <div class="container py-4">
+      <span class="badge-custom">Specialities</span>
+      <h1 class="fw-bold display-4 mb-3">Our Medical Departments</h1>
+      <p class="text-muted mx-auto" style="max-width: 600px;">CarePlus hosts multiple medical divisions equipped with modern healthcare assets and specialized physician teams.</p>
+    </div>
+  </section>
+
+  <!-- DEPARTMENTS GRID -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- 1. Cardiology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-heart animate__animated animate__pulse animate__infinite"></i></div>
+            <h3 class="dept-title">Cardiology</h3>
+            <p class="dept-desc">Comprehensive cardiac diagnostic testing including 2D echo, stress ECGs, angiograms, and coronary surgeries.</p>
+            <a href="doctors.html?dept=Cardiology" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 2. Neurology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-brain"></i></div>
+            <h3 class="dept-title">Neurology</h3>
+            <p class="dept-desc">Clinical therapies for peripheral nerve disorders, stroke recoveries, epilepsy tracking, and cognitive diseases.</p>
+            <a href="doctors.html?dept=Neurology" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 3. Orthopedics -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-bone"></i></div>
+            <h3 class="dept-title">Orthopedics</h3>
+            <p class="dept-desc">Reconstructive bone surgeries, hip/knee total replacements, fracture setups, and sports trauma therapies.</p>
+            <a href="doctors.html?dept=Orthopedics" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 4. ENT -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-ear-deaf"></i></div>
+            <h3 class="dept-title">ENT</h3>
+            <p class="dept-desc">Microscopic ear surgeries, sinus endoscopic solutions, and comprehensive throat & speech therapy panels.</p>
+            <a href="doctors.html?dept=ENT%20Specialist" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 5. General Medicine -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-briefcase-medical"></i></div>
+            <h3 class="dept-title">General Medicine</h3>
+            <p class="dept-desc">Primary diagnostic care, chronic disease management (diabetes, hypertension), and general physical health checkups.</p>
+            <a href="doctors.html" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 6. Gynecology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-venus"></i></div>
+            <h3 class="dept-title">Gynecology</h3>
+            <p class="dept-desc">Antenatal care packages, painless deliveries, oncology screenings, and family planning consultancy.</p>
+            <a href="doctors.html?dept=Gynecology" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 7. Pediatrics -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-baby"></i></div>
+            <h3 class="dept-title">Pediatrics</h3>
+            <p class="dept-desc">Child health trackers, comprehensive newborn immunization schedules, and childhood infection remedies.</p>
+            <a href="doctors.html?dept=Pediatrics" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 8. Dermatology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-hand-holding-droplet"></i></div>
+            <h3 class="dept-title">Dermatology</h3>
+            <p class="dept-desc">Medical and cosmetic remedies for skin conditions, acne scars, allergy testing, and laser rejuvenation.</p>
+            <a href="doctors.html?dept=Dermatology" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 9. Dentistry -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-tooth"></i></div>
+            <h3 class="dept-title">Dentistry</h3>
+            <p class="dept-desc">Root canals, dental implants, cosmetic alignments, orthodontic braces, and deep cleaning sessions.</p>
+            <a href="doctors.html?dept=Dentistry" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 10. Psychiatry -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-head-side-virus"></i></div>
+            <h3 class="dept-title">Psychiatry</h3>
+            <p class="dept-desc">Therapeutic counseling, panic and anxiety management, child behavioral guides, and sleep therapy sessions.</p>
+            <a href="doctors.html" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <!-- 11. Emergency Care -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card" style="border-color: rgba(239, 68, 68, 0.3);">
+            <div class="dept-icon-wrapper" style="background-color: rgba(239, 68, 68, 0.15); color: var(--danger);"><i class="fas fa-ambulance"></i></div>
+            <h3 class="dept-title">Emergency Care</h3>
+            <p class="dept-desc">Immediate life support, trauma units, surgical triage, and rapid response units operating 24 hours.</p>
+            <a href="contact.html" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-phone-alt me-2"></i>Emergency Line</a>
+          </div>
+        </div>
+        <!-- 12. Radiology -->
+        <div class="col-lg-4 col-md-6">
+          <div class="dept-card">
+            <div class="dept-icon-wrapper"><i class="fas fa-x-ray"></i></div>
+            <h3 class="dept-title">Radiology</h3>
+            <p class="dept-desc">High-precision diagnostic imaging containing 3T MRI, spiral CT scans, digital X-Rays, and ultrasounds.</p>
+            <a href="contact.html" class="btn btn-secondary-custom w-100 mt-auto"><i class="fas fa-info-circle me-2"></i>Inquire Lab</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white pt-5 pb-4" style="background-color: #0E1628 !important; border-top: 3px solid var(--primary);">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h4 class="fw-bold text-white mb-4"><i class="fas fa-heartbeat text-primary me-2"></i>CarePlus</h4>
+          <p class="text-muted">A premium healthcare provider offering clinical expertise, state-of-the-art diagnostic facilities, and compassionate patient care.</p>
+          <div class="d-flex gap-3 fs-5 mt-3">
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Quick Links</h5>
+          <ul class="list-unstyled text-muted d-flex flex-column gap-2">
+            <li><a href="index.html" class="hover-text-primary">Home</a></li>
+            <li><a href="about.html" class="hover-text-primary">About Us</a></li>
+            <li><a href="doctors.html" class="hover-text-primary">Doctors</a></li>
+            <li><a href="departments.html" class="hover-text-primary">Departments</a></li>
+            <li><a href="working-hours.html" class="hover-text-primary">Working Hours</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Contact Details</h5>
+          <p class="text-muted mb-2"><i class="fas fa-map-marker-alt text-primary me-2"></i> 123 Healthcare Blvd, Medical District, NY 10021</p>
+          <p class="text-muted mb-2"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (212) 555-0180</p>
+          <p class="text-muted mb-2"><i class="fas fa-envelope text-primary me-2"></i> contact@careplus.com</p>
+          <p class="text-danger fw-bold"><i class="fas fa-ambulance me-2"></i> Emergency: +1 (800) 555-0199</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Newsletter</h5>
+          <p class="text-muted small">Subscribe to get latest medical advice, wellness reports, and schedule updates.</p>
+          <form id="newsletter-form" class="mt-3">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Email Address" required style="border-radius: 50px 0 0 50px; font-size: 0.85rem;">
+              <button class="btn btn-primary" type="submit" style="border-radius: 0 50px 50px 0; background-color: var(--primary); border-color: var(--primary);"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <hr class="border-secondary mt-5 mb-4">
+      <div class="d-flex justify-content-between flex-wrap text-muted small">
+        <p class="m-0">&copy; 2026 CarePlus Hospital. All rights reserved.</p>
+        <p class="m-0">Designed by Antigravity</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- LIVE CHAT WIDGET -->
+  <div class="chat-widget">
+    <button id="chat-btn" class="chat-btn" aria-label="Open Chat"><i class="fas fa-comments"></i></button>
+    <div id="chat-window" class="chat-window">
+      <div class="chat-header">
+        <div class="chat-hospital-info">
+          <div class="chat-avatar"><i class="fas fa-user-md"></i></div>
+          <div>
+            <h5 class="chat-header-title">CarePlus Assistant</h5>
+            <span class="chat-header-status">Online</span>
+          </div>
+        </div>
+        <button id="chat-close" class="chat-close" aria-label="Close Chat"><i class="fas fa-times"></i></button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="chat-msg chat-msg-received">
+          Hello! Welcome to CarePlus Hospital. How can I help you today? You can ask about booking appointments, doctor availability, or working hours.
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input" class="chat-input" placeholder="Type a message...">
+        <button id="chat-send-btn" class="chat-send-btn" aria-label="Send Message"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS Modules -->
+  <script src="js/data-store.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Handle query parameters if pre-filtering department links -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const filterDept = urlParams.get('dept');
+      if (filterDept) {
+        // Find links and highlight, or direct them. In doctors page we already filter
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | CarePlus Hospital</title>
+  <meta name="description" content="Discover CarePlus Hospital's mission, vision, core values, and advanced facility features like clean environments, modern theatres, and patient records.">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .gallery-img-wrapper {
+      position: relative;
+      border-radius: var(--border-radius-lg);
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+      height: 250px;
+      background-color: var(--accent-light);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: var(--transition);
+      border: 1px solid var(--border-color);
+    }
+    .gallery-img-wrapper svg {
+      width: 100%;
+      height: 100%;
+      transition: var(--transition);
+    }
+    .gallery-img-wrapper:hover svg {
+      transform: scale(1.08);
+    }
+    .gallery-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(0, 180, 216, 0.9), transparent);
+      padding: 1.5rem;
+      color: #FFFFFF;
+      opacity: 0;
+      transition: var(--transition);
+    }
+    .gallery-img-wrapper:hover .gallery-overlay {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="page-loader" class="loader-wrapper">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-custom" href="index.html">
+        <i class="fas fa-heartbeat"></i> ARO HOSPITAL
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="doctors.html">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="departments.html">Departments</a></li>
+          <!-- <li class="nav-item"><a class="nav-link nav-link-custom" href="working-hours.html">Hours</a></li> -->
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+          <li class="nav-item" id="nav-session-area">
+            <a class="nav-link nav-link-custom nav-item-login" href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+          </li>
+
+          <li class="nav-item" id="nav-session-area">
+            <a class="nav-link nav-link-custom nav-item-login" href="signup.php  "><i class="fas fa-sold fa-user"></i> Register</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button class="theme-toggle-btn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- EMERGENCY BANNER -->
+  <div class="emergency-banner">
+    <div class="container">
+      <div class="emergency-content">
+        <span><i class="fas fa-exclamation-triangle me-2 animate__animated animate__flash animate__infinite"></i> <strong>24/7 Emergency Line:</strong> Immediate critical care and ambulance services.</span>
+        <span class="emergency-phone"><i class="fas fa-phone-alt"></i> +1 (800) 555-0199</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT PAGE HEADER -->
+  <section class="py-5 text-center" style="background: radial-gradient(circle at 10% 20%, rgba(0, 180, 216, 0.05) 0%, transparent 60%);">
+    <div class="container py-4">
+      <span class="badge-custom">Who We Are</span>
+      <h1 class="fw-bold display-4 mb-3">About CarePlus Hospital</h1>
+      <p class="text-muted mx-auto" style="max-width: 700px;">Established in 2012, CarePlus is dedicated to providing high-quality medical services with advanced technology, affordable billing plans, and an expert panel of medical specialists.</p>
+    </div>
+  </section>
+
+  <!-- MISSION, VISION, VALUES -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="custom-card text-center">
+            <div class="dept-icon-wrapper mx-auto mb-3" style="background-color: rgba(34, 197, 94, 0.15); color: var(--success);">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3 class="fw-bold mb-3">Our Mission</h3>
+            <p class="text-muted small">To deliver exceptional patient-centric clinical services with compassion, commitment, and accessibility, ensuring healthier lifestyles for families throughout our community.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="custom-card text-center">
+            <div class="dept-icon-wrapper mx-auto mb-3">
+              <i class="fas fa-eye"></i>
+            </div>
+            <h3 class="fw-bold mb-3">Our Vision</h3>
+            <p class="text-muted small">To be recognized globally as a model medical center for clinical innovation, academic excellence in research, and state-of-the-art diagnostic testing solutions.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="custom-card text-center">
+            <div class="dept-icon-wrapper mx-auto mb-3" style="background-color: rgba(239, 68, 68, 0.15); color: var(--danger);">
+              <i class="fas fa-hand-holding-heart"></i>
+            </div>
+            <h3 class="fw-bold mb-3">Core Values</h3>
+            <p class="text-muted small">Integrity, patient advocacy, excellence in operations, collaborative research, maintaining digital records privacy, and eco-friendly clean hospital settings.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="py-5 bg-light-section" style="background-color: var(--surface);">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="badge-custom">Advantages</span>
+        <h2 class="fw-bold">Why Choose CarePlus Hospital?</h2>
+        <p class="text-muted">A standard set of healthcare assets built entirely to prioritize patient convenience.</p>
+      </div>
+      <div class="row g-4">
+        <!-- 1. Experienced Doctors -->
+        <div class="col-md-4 col-sm-6">
+          <div class="d-flex gap-3 align-items-start p-3">
+            <div class="fs-2 text-primary"><i class="fas fa-user-md"></i></div>
+            <div>
+              <h5 class="fw-bold mb-2">Experienced Doctors</h5>
+              <p class="text-muted small">A core panel of board-certified specialists with decades of research and operating experience.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 2. Advanced Technology -->
+        <div class="col-md-4 col-sm-6">
+          <div class="d-flex gap-3 align-items-start p-3">
+            <div class="fs-2 text-primary"><i class="fas fa-microscope"></i></div>
+            <div>
+              <h5 class="fw-bold mb-2">Advanced Technology</h5>
+              <p class="text-muted small">Equipped with AI scanners, 3T MRI systems, clean-airflow operating theatres.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 3. Affordable Treatment -->
+        <div class="col-md-4 col-sm-6">
+          <div class="d-flex gap-3 align-items-start p-3">
+            <div class="fs-2 text-primary"><i class="fas fa-hand-holding-usd"></i></div>
+            <div>
+              <h5 class="fw-bold mb-2">Affordable Treatment</h5>
+              <p class="text-muted small">Flexible payment plans, multiple insurance coverages accepted with direct pre-approvals.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 4. 24/7 Emergency -->
+        <div class="col-md-4 col-sm-6">
+          <div class="d-flex gap-3 align-items-start p-3">
+            <div class="fs-2 text-primary"><i class="fas fa-ambulance"></i></div>
+            <div>
+              <h5 class="fw-bold mb-2">24x7 Emergency Care</h5>
+              <p class="text-muted small">Trauma response units, critical-care nurses, and dynamic ambulance dispatches on call.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 5. Online Appointment -->
+        <div class="col-md-4 col-sm-6">
+          <div class="d-flex gap-3 align-items-start p-3">
+            <div class="fs-2 text-primary"><i class="fas fa-laptop-medical"></i></div>
+            <div>
+              <h5 class="fw-bold mb-2">Online Appointments</h5>
+              <p class="text-muted small">Instantly request slots online and skip queue lines completely upon arrival.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 6. Digital Records -->
+        <div class="col-md-4 col-sm-6">
+          <div class="d-flex gap-3 align-items-start p-3">
+            <div class="fs-2 text-primary"><i class="fas fa-file-medical-alt"></i></div>
+            <div>
+              <h5 class="fw-bold mb-2">Digital Records</h5>
+              <p class="text-muted small">Secure encrypted storage of history, diagnostic files, and prescription lists.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 7. Clean Environment -->
+        <div class="col-md-4 col-sm-6 mx-auto">
+          <div class="d-flex gap-3 align-items-start p-3">
+            <div class="fs-2 text-primary"><i class="fas fa-sparkles"></i></div>
+            <div>
+              <h5 class="fw-bold mb-2">Clean Environment</h5>
+              <p class="text-muted small">Daily sterilization routines keeping rooms sterile and patients comfortable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITY GALLERY -->
+  <section class="py-5 bg-light-section">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="badge-custom">Our Campus</span>
+        <h2 class="fw-bold">Hospital Gallery</h2>
+      </div>
+      <div class="row g-4">
+        <!-- 1. Operation Theatre -->
+        <div class="col-md-6 col-lg-3">
+          <div class="gallery-img-wrapper">
+            <svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100%" height="100%" fill="#E0F2FE"/>
+              <!-- Operating Table -->
+              <rect x="70" y="160" width="160" height="15" rx="5" fill="#94A3B8"/>
+              <rect x="140" y="175" width="20" height="40" fill="#64748B"/>
+              <rect x="100" y="215" width="100" height="10" rx="3" fill="#475569"/>
+              <!-- Overhead Surgery Lamp -->
+              <circle cx="150" cy="60" r="25" fill="#FFFFFF" filter="drop-shadow(0 0 10px #38BDF8)"/>
+              <line x1="150" y1="0" x2="150" y2="35" stroke="#64748B" stroke-width="4"/>
+              <rect x="120" y="35" width="60" height="8" rx="2" fill="#475569"/>
+              <!-- Pulse Monitor Screen -->
+              <rect x="20" y="100" width="40" height="30" rx="3" fill="#1E293B"/>
+              <path d="M22,115 L28,115 L32,105 L36,125 L40,110 L45,115 L58,115" fill="none" stroke="#22C55E" stroke-width="2"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h5 class="fw-bold mb-1">Operation Theatre</h5>
+              <p class="small m-0">Advanced sterile setup with HEPA filters.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 2. Reception -->
+        <div class="col-md-6 col-lg-3">
+          <div class="gallery-img-wrapper">
+            <svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100%" height="100%" fill="#F0FDFA"/>
+              <!-- Desk -->
+              <path d="M20,180 L280,180 L250,230 L50,230 Z" fill="#0D9488"/>
+              <!-- Computer -->
+              <rect x="120" y="140" width="35" height="25" rx="2" fill="#E2E8F0" stroke="#64748B"/>
+              <rect x="132" y="165" width="10" height="15" fill="#64748B"/>
+              <rect x="125" y="177" width="24" height="3" fill="#475569"/>
+              <!-- Flower vase -->
+              <ellipse cx="60" cy="160" rx="10" ry="20" fill="#99F6E4"/>
+              <path d="M52,145 Q60,110 50,90 M60,140 Q63,115 72,95 M64,142 Q55,120 58,100" stroke="#14B8A6" stroke-width="2" fill="none"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h5 class="fw-bold mb-1">Reception Counter</h5>
+              <p class="small m-0">24/7 helpdesk & emergency triage coordinates.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 3. Patient Rooms -->
+        <div class="col-md-6 col-lg-3">
+          <div class="gallery-img-wrapper">
+            <svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100%" height="100%" fill="#EFF6FF"/>
+              <!-- Bed -->
+              <rect x="40" y="150" width="220" height="30" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+              <rect x="50" y="130" width="35" height="20" rx="4" fill="#F1F5F9"/> <!-- Pillow -->
+              <rect x="40" y="170" width="220" height="20" fill="#00B4D8"/> <!-- Blanket -->
+              <!-- Legs -->
+              <rect x="60" y="180" width="10" height="35" fill="#64748B"/>
+              <rect x="230" y="180" width="10" height="35" fill="#64748B"/>
+              <!-- Window with light -->
+              <rect x="220" y="30" width="50" height="80" rx="5" fill="#FFF" opacity="0.6"/>
+              <line x1="245" y1="30" x2="245" y2="110" stroke="#E2E8F0"/>
+              <line x1="220" y1="70" x2="270" y2="70" stroke="#E2E8F0"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h5 class="fw-bold mb-1">Patient Rooms</h5>
+              <p class="small m-0">Comfortable, sanitized, and highly ventilated rooms.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 4. Diagnostic Lab -->
+        <div class="col-md-6 col-lg-3">
+          <div class="gallery-img-wrapper">
+            <svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100%" height="100%" fill="#F8FAFC"/>
+              <!-- Shelves with test tubes -->
+              <rect x="30" y="50" width="120" height="10" fill="#64748B"/>
+              <rect x="45" y="15" width="8" height="35" fill="#EF4444" rx="2"/>
+              <rect x="60" y="20" width="8" height="30" fill="#3B82F6" rx="2"/>
+              <rect x="75" y="10" width="8" height="40" fill="#10B981" rx="2"/>
+              <!-- Microscope -->
+              <rect x="180" y="180" width="60" height="15" rx="3" fill="#334155"/>
+              <path d="M210,180 L210,130 C210,120 230,120 230,130 L230,145" stroke="#475569" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <rect x="195" y="145" width="20" height="8" fill="#94A3B8"/>
+              <circle cx="210" cy="115" r="10" fill="#CBD5E1"/>
+            </svg>
+            <div class="gallery-overlay">
+              <h5 class="fw-bold mb-1">Diagnostic Lab</h5>
+              <p class="small m-0">Advanced blood tests, cultures, and diagnostic imaging.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white pt-5 pb-4" style="background-color: #0E1628 !important; border-top: 3px solid var(--primary);">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h4 class="fw-bold text-white mb-4"><i class="fas fa-heartbeat text-primary me-2"></i>CarePlus</h4>
+          <p class="text-muted">A premium healthcare provider offering clinical expertise, state-of-the-art diagnostic facilities, and compassionate patient care.</p>
+          <div class="d-flex gap-3 fs-5 mt-3">
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Quick Links</h5>
+          <ul class="list-unstyled text-muted d-flex flex-column gap-2">
+            <li><a href="index.html" class="hover-text-primary">Home</a></li>
+            <li><a href="about.html" class="hover-text-primary">About Us</a></li>
+            <li><a href="doctors.html" class="hover-text-primary">Doctors</a></li>
+            <li><a href="departments.html" class="hover-text-primary">Departments</a></li>
+            <li><a href="working-hours.html" class="hover-text-primary">Working Hours</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Contact Details</h5>
+          <p class="text-muted mb-2"><i class="fas fa-map-marker-alt text-primary me-2"></i> 123 Healthcare Blvd, Medical District, NY 10021</p>
+          <p class="text-muted mb-2"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (212) 555-0180</p>
+          <p class="text-muted mb-2"><i class="fas fa-envelope text-primary me-2"></i> contact@careplus.com</p>
+          <p class="text-danger fw-bold"><i class="fas fa-ambulance me-2"></i> Emergency: +1 (800) 555-0199</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Newsletter</h5>
+          <p class="text-muted small">Subscribe to get latest medical advice, wellness reports, and schedule updates.</p>
+          <form id="newsletter-form" class="mt-3">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Email Address" required style="border-radius: 50px 0 0 50px; font-size: 0.85rem;">
+              <button class="btn btn-primary" type="submit" style="border-radius: 0 50px 50px 0; background-color: var(--primary); border-color: var(--primary);"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <hr class="border-secondary mt-5 mb-4">
+      <div class="d-flex justify-content-between flex-wrap text-muted small">
+        <p class="m-0">&copy; 2026 CarePlus Hospital. All rights reserved.</p>
+        <p class="m-0">Designed by Antigravity</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- LIVE CHAT WIDGET -->
+  <div class="chat-widget">
+    <button id="chat-btn" class="chat-btn" aria-label="Open Chat"><i class="fas fa-comments"></i></button>
+    <div id="chat-window" class="chat-window">
+      <div class="chat-header">
+        <div class="chat-hospital-info">
+          <div class="chat-avatar"><i class="fas fa-user-md"></i></div>
+          <div>
+            <h5 class="chat-header-title">CarePlus Assistant</h5>
+            <span class="chat-header-status">Online</span>
+          </div>
+        </div>
+        <button id="chat-close" class="chat-close" aria-label="Close Chat"><i class="fas fa-times"></i></button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="chat-msg chat-msg-received">
+          Hello! Welcome to CarePlus Hospital. How can I help you today? You can ask about booking appointments, doctor availability, or working hours.
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input" class="chat-input" placeholder="Type a message...">
+        <button id="chat-send-btn" class="chat-send-btn" aria-label="Send Message"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS Modules -->
+  <script src="js/data-store.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,513 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/animations.css">  
+    <link rel="stylesheet" href="css/main.css">  
+    <link rel="stylesheet" href="css/index.css">
+    <title>eDoc</title>
+    <style>
+        table{
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+    </style>
+        
+</head>
+<body>
+    
+    <div class="full-height">
+        <center>
+        <table border="0">
+            <tr>
+                <td width="80%">
+                    <font class="edoc-logo">ORA </font>
+                    <font class="edoc-logo-sub">| HOSPITAL</font>
+                </td>
+                <td width="10%">
+                   <a href="login.php"  class="non-style-link"><p class="nav-item">LOGIN</p></a>
+                </td>
+                <td  width="10%">
+                    <a href="signup.php" class="non-style-link"><p class="nav-item" style="padding-right: 10px;">REGISTER</p></a>
+                </td>
+            </tr>
+            
+            <tr>
+                <td  colspan="3">
+                    <p class="heading-text">Avoid Hassles & Delays.</p>
+
+                </td>
+            </tr>
+            <tr>
+                <td  colspan="3">
+                    <p class="sub-text2">How is health today, Sounds like not good!<br>Don't worry. Find your doctor online Book as you wish with eDoc. <br>
+                    We offer you a free doctor channeling service, Make your appointment now.</p>
+                </td>
+            </tr>
+            <tr>
+                
+                <td colspan="3">
+                    <center>
+                    <a href="login.php" >
+                        <input type="button" value="Make Appointment" class="login-btn btn-primary btn" style="padding-left: 25px;padding-right: 25px;padding-top: 10px;padding-bottom: 10px;">
+                    </a>
+                </center>
+                </td>
+                
+            </tr>
+            <tr>
+                <td colspan="3">
+                   
+                </td>
+            </tr>
+        </table>
+        <p class="sub-text2 footer-hashen"></p>
+    </center>
+    
+    </div>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARO HOSPITAL | Your Health, Our Priority</title>
+  <meta name="description" content="Book appointments with experienced doctors quickly and easily. CarePlus Hospital offers premium healthcare with state-of-the-art facilities.">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <!-- STICKY NAVIGATION -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-custom" href="index.html">
+        <i class="fas fa-heartbeat"></i> ARO HOSPITAL
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="doctors.html">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="departments.html">Departments</a></li>
+          <!-- <li class="nav-item"><a class="nav-link nav-link-custom" href="working-hours.html">Hours</a></li> -->
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+          <li class="nav-item" id="nav-session-area">
+            <a class="nav-link nav-link-custom nav-item-login" href="login.php"><i class="fas fa-sign-in-alt"></i> Login</a>
+          </li>
+
+          <li class="nav-item" id="nav-session-area">
+            <a class="nav-link nav-link-custom nav-item-login" href="signup.php"><i class="fas fa-sold fa-user"></i> Register</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button class="theme-toggle-btn" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- EMERGENCY BANNER -->
+  <div class="emergency-banner">
+    <div class="container">
+      <div class="emergency-content">
+        <span><i class="fas fa-exclamation-triangle me-2 animate__animated animate__flash animate__infinite"></i> <strong>24/7 Emergency Line:</strong> Immediate critical care and ambulance services.</span>
+        <span class="emergency-phone"><i class="fas fa-phone-alt"></i> +1 (800) 555-0199</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center min-vh-75">
+        <div class="col-lg-6 mb-5 mb-lg-0">
+          <span class="badge-custom"><i class="fas fa-shield-alt me-2"></i>Award Winning Healthcare</span>
+          <h1 class="hero-title">Your Health,<br><span>Our Priority</span></h1>
+          <p class="hero-subtitle">Book appointments with highly experienced doctors quickly and easily. Receive world-class care and digital records access at your fingertips.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="appointment.html" class="btn btn-primary-custom btn-ripple"><i class="fas fa-calendar-alt me-2"></i>Book Appointment</a>
+            <a href="doctors.html" class="btn btn-secondary-custom"><i class="fas fa-user-md me-2"></i>View Doctors</a>
+          </div>
+        </div>
+        <div class="col-lg-6 hero-svg-wrapper">
+          <!-- Premium SVG Hospital & Doctor Scene -->
+          <svg viewBox="0 0 500 450" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00B4D8" />
+                <stop offset="100%" stop-color="#90E0EF" />
+              </linearGradient>
+              <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#48CAE4" />
+                <stop offset="100%" stop-color="#0077B6" />
+              </linearGradient>
+            </defs>
+            <!-- Background circles -->
+            <circle cx="250" cy="220" r="180" fill="url(#blueGrad)" opacity="0.15" />
+            <circle cx="100" cy="100" r="40" fill="#90E0EF" opacity="0.3" />
+            <circle cx="420" cy="350" r="60" fill="#00B4D8" opacity="0.1" />
+            
+            <!-- Hospital Building Silhouette -->
+            <rect x="80" y="160" width="160" height="200" rx="10" fill="#FFFFFF" filter="drop-shadow(0 10px 20px rgba(0,180,216,0.1))" />
+            <rect x="240" y="210" width="120" height="150" rx="8" fill="#F0F9FF" />
+            <!-- Windows -->
+            <rect x="100" y="190" width="30" height="30" rx="5" fill="#E0F2FE" />
+            <rect x="150" y="190" width="30" height="30" rx="5" fill="#E0F2FE" />
+            <rect x="200" y="190" width="30" height="30" rx="5" fill="#E0F2FE" />
+            <rect x="100" y="240" width="30" height="30" rx="5" fill="#E0F2FE" />
+            <rect x="150" y="240" width="30" height="30" rx="5" fill="#E0F2FE" />
+            <rect x="200" y="240" width="30" height="30" rx="5" fill="#E0F2FE" />
+            <rect x="260" y="235" width="25" height="25" rx="4" fill="#90E0EF" />
+            <rect x="300" y="235" width="25" height="25" rx="4" fill="#90E0EF" />
+            
+            <!-- Red Cross Emblem -->
+            <circle cx="160" cy="115" r="25" fill="#FF4D4D" />
+            <rect x="154" y="100" width="12" height="30" rx="3" fill="#FFFFFF" />
+            <rect x="145" y="109" width="30" height="12" rx="3" fill="#FFFFFF" />
+
+            <!-- Main Doctor Vector Representation -->
+            <g transform="translate(240, 160)">
+              <!-- Body -->
+              <path d="M40,160 C10,160 0,200 0,260 L140,260 C140,200 130,160 100,160 Z" fill="url(#purpleGrad)" />
+              <path d="M45,160 L70,200 L95,160 Z" fill="#E0F2FE" /> <!-- Collar -->
+              <rect x="63" y="190" width="14" height="70" fill="#0077B6" /> <!-- Tie -->
+              <circle cx="70" cy="100" r="35" fill="#FFE0B2" /> <!-- Face -->
+              <!-- Hair -->
+              <path d="M32,95 C32,60 108,60 108,95 C115,85 105,70 70,70 C35,70 25,85 32,95 Z" fill="#374151" />
+              <!-- Stethoscope -->
+              <path d="M50,135 Q70,170 90,135" fill="none" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" />
+            </g>
+
+            <!-- Floating medical icons -->
+            <g transform="translate(50, 280)" class="floating-icon">
+              <circle cx="20" cy="20" r="25" fill="#FFFFFF" filter="drop-shadow(0 4px 10px rgba(0,0,0,0.05))" />
+              <path d="M12,18 L28,18 M20,10 L20,26" stroke="#00B4D8" stroke-width="4" stroke-linecap="round" />
+            </g>
+            <g transform="translate(380, 120)">
+              <circle cx="20" cy="20" r="25" fill="#FFFFFF" filter="drop-shadow(0 4px 10px rgba(0,0,0,0.05))" />
+              <path d="M13,20 Q20,10 27,20 Q20,30 13,20 Z" fill="none" stroke="#22C55E" stroke-width="3" />
+              <circle cx="20" cy="20" r="4" fill="#22C55E" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTICS SECTION -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <div class="stat-number" data-target="100" data-suffix="+">0+</div>
+            <div class="stat-label">Doctors</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <div class="stat-number" data-target="50000" data-suffix="+">0+</div>
+            <div class="stat-label">Patients Served</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <div class="stat-number" data-target="20" data-suffix="+">0+</div>
+            <div class="stat-label">Departments</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <div class="stat-number" data-target="24" data-suffix="/7">0/7</div>
+            <div class="stat-label">Emergency Care</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST SERVICES / PROMOTIONS -->
+  <section class="py-5 bg-light-section">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <span class="badge-custom">Departments</span>
+        <h2 class="fw-bold">Our Medical Specializations</h2>
+        <p class="text-muted mx-auto" style="max-width: 600px;">We offer comprehensive primary and specialized medical therapies supported by modern diagnosis systems.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="custom-card text-center">
+            <div class="dept-icon-wrapper mx-auto">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h4 class="dept-title">Cardiology</h4>
+            <p class="dept-desc">Heart failure management, angiography, ECG testing, pacemaker checkups.</p>
+            <a href="departments.html" class="text-primary fw-bold text-decoration-none">Read More <i class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="custom-card text-center">
+            <div class="dept-icon-wrapper mx-auto">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h4 class="dept-title">Neurology</h4>
+            <p class="dept-desc">Treatment for epilepsy, strokes, alzheimers, and chronic migraine therapies.</p>
+            <a href="departments.html" class="text-primary fw-bold text-decoration-none">Read More <i class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="custom-card text-center">
+            <div class="dept-icon-wrapper mx-auto">
+              <i class="fas fa-bone"></i>
+            </div>
+            <h4 class="dept-title">Orthopedics</h4>
+            <p class="dept-desc">Joint replacements, fracture management, spinal surgery, sport injuries.</p>
+            <a href="departments.html" class="text-primary fw-bold text-decoration-none">Read More <i class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="custom-card text-center">
+            <div class="dept-icon-wrapper mx-auto">
+              <i class="fas fa-baby"></i>
+            </div>
+            <h4 class="dept-title">Pediatrics</h4>
+            <p class="dept-desc">Newborn care, growth monitoring, child immunization schedules.</p>
+            <a href="departments.html" class="text-primary fw-bold text-decoration-none">Read More <i class="fas fa-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS CAROUSEL -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="badge-custom">Reviews</span>
+        <h2 class="fw-bold">What Our Patients Say</h2>
+      </div>
+      <div class="carousel-container">
+        <div class="testimonial-slide">
+          <div class="testimonial-avatar">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#48CAE4"/><circle cx="50" cy="40" r="20" fill="#FFF"/><path d="M20 85 C 20 60, 80 60, 80 85 Z" fill="#FFF"/></svg>
+          </div>
+          <p class="testimonial-text">"Booking an appointment was incredibly fast. I got confirmation in minutes and met Dr. John Smith the next day. Truly hassle-free healthcare!"</p>
+          <div class="testimonial-author">Sarah Jenkins</div>
+          <div class="testimonial-role">Cardiology Patient</div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-avatar">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#00B4D8"/><circle cx="50" cy="40" r="20" fill="#FFF"/><path d="M20 85 C 20 60, 80 60, 80 85 Z" fill="#FFF"/></svg>
+          </div>
+          <p class="testimonial-text">"The dashboard allows me to track all my appointments and patient history. The environment at CarePlus is stellar and very clean."</p>
+          <div class="testimonial-author">Marcus Aurelius</div>
+          <div class="testimonial-role">General Health Patient</div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-avatar">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#90E0EF"/><circle cx="50" cy="40" r="20" fill="#FFF"/><path d="M20 85 C 20 60, 80 60, 80 85 Z" fill="#FFF"/></svg>
+          </div>
+          <p class="testimonial-text">"Superb consultation. Dr. Sarah Wilson was very detailed in explaining my diagnosis and the treatment plan she mapped out."</p>
+          <div class="testimonial-author">Helen Cho</div>
+          <div class="testimonial-role">Dermatology Patient</div>
+        </div>
+        <div class="carousel-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQS ACCORDION -->
+  <section class="py-5 bg-light-section">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <span class="badge-custom">FAQs</span>
+        <h2 class="fw-bold">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <div class="faq-header">
+            How do I book an appointment online?
+            <i class="fas fa-plus faq-icon"></i>
+          </div>
+          <div class="faq-body">
+            You can book an appointment by clicking the 'Book Appointment' button in the navigation bar. Select your department, preferred doctor, choosing a date and time, fill in your details, and submit.
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-header">
+            Can I cancel or reschedule my appointment?
+            <i class="fas fa-plus faq-icon"></i>
+          </div>
+          <div class="faq-body">
+            Yes, patients can manage their schedule by logging in to the portal. Alternatively, you can contact our patient desk helpline directly at +1 (800) 555-0199.
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-header">
+            What documents do I need to bring?
+            <i class="fas fa-plus faq-icon"></i>
+          </div>
+          <div class="faq-body">
+            Please bring a valid photo ID, your insurance cards, lists of any current medications, and past medical history reports or logs related to your symptoms.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST NEWS SECTION -->
+  <section class="py-5">
+    <div class="container py-5">
+      <div class="text-center mb-5">
+        <span class="badge-custom">Latest News</span>
+        <h2 class="fw-bold">Health Tips & Innovations</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="custom-card">
+            <span class="badge bg-primary mb-3">Health Tips</span>
+            <h4 class="fw-bold mb-3">Maintaining Heart Health in a Digital Age</h4>
+            <p class="text-muted small">Learn how sitting desk jobs affect heart health and active lifestyle changes to integrate into daily work hours.</p>
+            <hr class="border-color">
+            <div class="d-flex justify-content-between text-muted small">
+              <span><i class="far fa-calendar me-1"></i> July 2, 2026</span>
+              <span>By Dr. John Smith</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="custom-card">
+            <span class="badge bg-success mb-3">Technology</span>
+            <h4 class="fw-bold mb-3">AI in Advanced Diagnostic Care</h4>
+            <p class="text-muted small">Exploring how CarePlus is implementing machine learning and neural networks to detect micro-anomalies early.</p>
+            <hr class="border-color">
+            <div class="d-flex justify-content-between text-muted small">
+              <span><i class="far fa-calendar me-1"></i> June 28, 2026</span>
+              <span>Research Dept</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="custom-card">
+            <span class="badge bg-danger mb-3">Pediatrics</span>
+            <h4 class="fw-bold mb-3">Childhood Vaccination Schedules</h4>
+            <p class="text-muted small">A complete checklist and timelines for newborn immunization requirements to protect against common viruses.</p>
+            <hr class="border-color">
+            <div class="d-flex justify-content-between text-muted small">
+              <span><i class="far fa-calendar me-1"></i> June 15, 2026</span>
+              <span>By Dr. Emily Clark</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white pt-5 pb-4" style="background-color: #0E1628 !important; border-top: 3px solid var(--primary);">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h4 class="fw-bold text-white mb-4"><i class="fas fa-heartbeat text-primary me-2"></i>CarePlus</h4>
+          <p class="text-muted">A premium healthcare provider offering clinical expertise, state-of-the-art diagnostic facilities, and compassionate patient care.</p>
+          <div class="d-flex gap-3 fs-5 mt-3">
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-muted hover-text-primary"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Quick Links</h5>
+          <ul class="list-unstyled text-muted d-flex flex-column gap-2">
+            <li><a href="index.html" class="hover-text-primary">Home</a></li>
+            <li><a href="about.html" class="hover-text-primary">About Us</a></li>
+            <li><a href="doctors.html" class="hover-text-primary">Doctors</a></li>
+            <li><a href="departments.html" class="hover-text-primary">Departments</a></li>
+            <li><a href="working-hours.html" class="hover-text-primary">Working Hours</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Contact Details</h5>
+          <p class="text-muted mb-2"><i class="fas fa-map-marker-alt text-primary me-2"></i> 123 Healthcare Blvd, Medical District, NY 10021</p>
+          <p class="text-muted mb-2"><i class="fas fa-phone-alt text-primary me-2"></i> +1 (212) 555-0180</p>
+          <p class="text-muted mb-2"><i class="fas fa-envelope text-primary me-2"></i> contact@careplus.com</p>
+          <p class="text-danger fw-bold"><i class="fas fa-ambulance me-2"></i> Emergency: +1 (800) 555-0199</p>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-bold text-white mb-4">Newsletter</h5>
+          <p class="text-muted small">Subscribe to get latest medical advice, wellness reports, and schedule updates.</p>
+          <form id="newsletter-form" class="mt-3">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Email Address" required style="border-radius: 50px 0 0 50px; font-size: 0.85rem;">
+              <button class="btn btn-primary" type="submit" style="border-radius: 0 50px 50px 0; background-color: var(--primary); border-color: var(--primary);"><i class="fas fa-paper-plane"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <hr class="border-secondary mt-5 mb-4">
+      <div class="d-flex justify-content-between flex-wrap text-muted small">
+        <p class="m-0">&copy; 2026 ARO Hospital. All rights reserved.</p>
+        <p class="m-0"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- LIVE CHAT WIDGET -->
+  <div class="chat-widget">
+    <button id="chat-btn" class="chat-btn" aria-label="Open Chat"><i class="fas fa-comments"></i></button>
+    <div id="chat-window" class="chat-window">
+      <div class="chat-header">
+        <div class="chat-hospital-info">
+          <div class="chat-avatar"><i class="fas fa-user-md"></i></div>
+          <div>
+            <h5 class="chat-header-title">ARO Assitant Assistant</h5>
+            <span class="chat-header-status">Online</span>
+          </div>
+        </div>
+        <button id="chat-close" class="chat-close" aria-label="Close Chat"><i class="fas fa-times"></i></button>
+      </div>
+      <div id="chat-messages" class="chat-messages">
+        <div class="chat-msg chat-msg-received">
+          Hello! Welcome to ARO Hospital. How can I help you today? You can ask about booking appointments, doctor availability, or working hours.
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chat-input" class="chat-input" placeholder="Type a message...">
+        <button id="chat-send-btn" class="chat-send-btn" aria-label="Send Message"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS Modules -->
+  <script src="js/data-store.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Handle newsletter subscription demo
+    document.getElementById("newsletter-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Thank you for subscribing to the CarePlus newsletter!");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
